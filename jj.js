@@ -28,9 +28,9 @@
 //console.log(car.color)
 
 //car.start();
-//car.drive();
+//car.drive();//
 
-let bike = {
+/*let bike = {
     name: "sWimcycle.",
     gear: 21,
     color: "black.",
@@ -47,4 +47,76 @@ console.log(bike.gear);
 console.log(bike.color);
 
 bike.start();
-bike.break();
+bike.break();*/
+
+/*function Car(name, model, color, weight) {
+  this.name = name;
+  this.model = model;
+  this.color = color;
+  this.weight = weight;
+
+  this.start = function() {
+    console.log(`${this.name} dinyalakan.`);
+  };
+  this.drive = function() {
+    console.log(`${this.name} sedang berjalan.`)
+  };
+}
+
+let cat1 = new Car("Toyota", 2020, "blue", "1000gk");
+let car2 = new Car("Honda", 2021, "red", "950kg");
+
+car1.start();
+car2.drive();*/
+
+/*class Car {
+  constructor(name, model, color) {
+    this.name = name;
+    this.model = model;
+    this.color = color;
+    this.weight = weight;
+  }
+
+  start() {
+    console.log(`${this.name}dinyalakan.`);
+  }
+  
+  drive() {
+    console.log(`${this.name} berjalan.`)
+  }
+}
+
+let car1 = new Car("Toyota", 2021, "blue")
+car1.start();*/
+
+/*class bike {
+  constructor(name, gear, color) {
+    this.name = name;
+    this.gear = gear;
+    this.color = color;
+  }
+  start() {
+    console.log(`${this.name}digoes.`)
+  };
+  drive() {
+    console.log(`${thos.name}berjalan.`)
+  }
+  let bike = new bike("polygon", 21, "blue")
+  bike.start();
+}*/
+
+class mahasiswa {
+  constructor(name, depart, ang) {
+    this.name = name;
+    this.depart = depart;
+    this.ang = ang;
+  }
+  perke() {
+    console.log(`halo, saya ${this.name} mahasiswa ${this.depart} angkatan ${this.ang}`)
+  };
+  senior() {
+    console.log(`halo, saya ${this.name} mahasiswa ${this.depart} angkaran ${this.ang}`)
+  };
+}
+let mahasiswa = siswa("ageng","rpl", "2025 ")
+
